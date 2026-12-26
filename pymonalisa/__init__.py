@@ -15,7 +15,7 @@ from pymonalisa.remotecdm import RemoteCdm
 from pymonalisa.session import Session
 from pymonalisa.ticket import Ticket
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __authors__ = ["ReiDoBrega"]
 
 __all__ = [
