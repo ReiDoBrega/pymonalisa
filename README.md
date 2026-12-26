@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/pymonalisa-logo.png" alt="pymonalisa - MonaLisa DRM" width="520"><br>
+  <img src="https://raw.githubusercontent.com/ReiDoBrega/pymonalisa/main/docs/images/pymonalisa-logo.png" alt="pymonalisa - MonaLisa DRM" width="520"><br>
   <sup><em>MonaLisa LicenseVersion 3 / 5 CDM in Python</em></sup>
 </p>
 
@@ -71,7 +71,7 @@ python -m pymonalisa license \
 Example output:
 
 ```text
-2026-01-01 00:00:00 [I] pymonalisa : pymonalisa version 0.2.0 Copyright (c) 2025-2026 pymonalisa Team
+2026-01-01 00:00:00 [I] pymonalisa : pymonalisa version 0.2.1 Copyright (c) 2025-2026 pymonalisa Team
 2026-01-01 00:00:00 [I] pymonalisa : MonaLisa Content Decryption Module for Python
 2026-01-01 00:00:00 [I] pymonalisa : Run 'pymonalisa --help' for help
 2026-01-01 00:00:00 [I] license : Loaded Device: monalisa_android-tv_v5.2.8-921150de_0292_lv5.mld
