@@ -1,0 +1,15 @@
+# Example pymonalisa serve configuration.
+# Copy to serve.yml, replace every placeholder, and keep the file
+# private: secrets grant key extraction on the listed devices.
+devices:
+  - name: Android-v5
+    path: LV5/monalisa_android-tv_v5.2.8-921150de_0292_lv5.mld
+  - name: AndroidTV-v3
+    path: LV3/monalisa_android-phone_v3.0.5-b7bfbf64_c665_lv3.mld
+users:
+  change-me-secret:
+    username: alice
+    devices:
+      - Android-v5
+      - AndroidTV-v3
+force_privacy_mode: false

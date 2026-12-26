@@ -109,3 +109,14 @@ venv.bak/
 .cookies/
 .temp/
 .output/
+
+# MonaLisa generated device files
+LV3/
+LV5/
+*.mld
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/

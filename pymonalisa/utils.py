@@ -1,22 +1,15 @@
-from typing import List
+"""Utility helpers."""
 
-def get_env_strings() -> List[str]:
-    return [
-        'USER=web_user',
-        'LOGNAME=web_user', 
-        'PATH=/',
-        'PWD=/',
-        'HOME=/home/web_user',
-        'LANG=zh_CN.UTF-8',
-        '_=./this.program'
-    ]
+from __future__ import annotations
 
 
-def bytes_to_hex(data: bytes) -> str:
-    """Convert bytes to uppercase hex string"""
-    return data.hex().upper()
+class Utils:
+    """Small conversion helpers."""
+
+    @staticmethod
+    def bytes_to_int(data: bytes) -> int:
+        """Convert big-endian bytes to an integer."""
+        return int.from_bytes(data, "big")
 
 
-def hex_to_bytes(hex_str: str) -> bytes:
-    """Convert hex string to bytes"""
-    return bytes.fromhex(hex_str)
+__all__ = ("Utils",)
